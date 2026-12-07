@@ -1,0 +1,415 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Destiny Techcraft</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="47f3089984e3f5d0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#111111',
+        'on-primary': '#FFFFFF',
+        'accent': '#D9531E',
+        'surface': '#F6F5F1',
+        'on-surface': '#111111',
+        'on-surface-muted': '#5E5F5C',
+        'outline': '#DCDCD6',
+        'surface-dark': '#111111',
+        'on-surface-dark': '#FFFFFF',
+        'on-surface-dark-muted': '#ADABAA',
+        'outline-dark': '#2A2A28',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-2.2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.4px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.9px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'link-nudge': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'link-nudge': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'link-nudge': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. TOP NAVIGATION (LIGHT) -->
+    <header class="w-full bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <!-- Left: Wordmark -->
+        <a href="../destiny-techcraft-homepage/DestinyTechcraftHomepage.html" class="inline-flex items-baseline shrink-0 group">
+          <span class="font-headline text-title-lg uppercase tracking-tighter font-bold text-on-surface" data-design-text-token="title-lg">DESTINY TECHCRAFT</span>
+          <span class="inline-block w-2 h-2 bg-accent ml-gutter-xs rounded-none" aria-hidden="true"></span>
+        </a>
+
+        <!-- Center: 5 Clean Text Links -->
+        <nav aria-label="Primary navigation" class="hidden md:block">
+          <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex items-center gap-gutter-xl">
+            <li>
+              <a href="../destiny-techcraft-homepage/DestinyTechcraftHomepage.html" class="font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Home</span>
+              </a>
+            </li>
+            <li>
+              <a href="../destiny-techcraft-about/DestinyTechcraftAbout.html" class="font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">About</span>
+              </a>
+            </li>
+            <li>
+              <a href="../destiny-techcraft-services/DestinyTechcraftServices.html" class="font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Services</span>
+              </a>
+            </li>
+            <li>
+              <a href="../destiny-techcraft-process/DestinyTechcraftProcess.html" class="font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Process</span>
+              </a>
+            </li>
+            <li>
+              <a href="#contact-split" aria-current="page" class="font-label text-label-lg text-on-surface border-b border-on-surface pb-gutter-xs">
+                <span data-design-text-token="label-lg">Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Right: Region Switcher + Underlined CTA + Mobile MENU -->
+        <div class="flex items-center gap-gutter-xl shrink-0">
+          <div class="hidden md:flex items-center gap-gutter-xs font-mono text-mono-sm" aria-label="Region switcher">
+            <span class="text-on-surface underline underline-offset-4" data-design-text-token="mono-sm">India</span>
+            <span class="text-on-surface-muted" data-design-text-token="mono-sm">/</span>
+            <a href="https://destinytechcraft.tech" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="mono-sm">Global ↗</span>
+            </a>
+          </div>
+
+          <a href="#project-brief" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex group items-center gap-gutter-xs text-on-surface border-b border-on-surface pb-gutter-xs rounded-none transition-colors duration-state-change ease-state-change hover:text-on-surface-muted hover:border-on-surface-muted">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Start Your Project</span>
+            <span class="font-label text-label-lg transition-transform duration-link-nudge ease-link-nudge group-hover:translate-x-1" aria-hidden="true" data-design-text-token="label-lg">→</span>
+          </a>
+
+          <button type="button" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden font-mono text-mono-sm uppercase text-on-surface border border-outline px-gutter-md py-gutter-sm rounded-none hover:border-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="mono-sm">MENU</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Slide-Down Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-surface border-t border-outline">
+        <div class="px-gutter-lg py-gutter-xl flex flex-col gap-gutter-lg">
+          <nav aria-label="Mobile navigation">
+            <ul class="flex flex-col border-t border-b border-outline divide-y divide-outline">
+              <li>
+                <a href="../destiny-techcraft-homepage/DestinyTechcraftHomepage.html" class="block py-gutter-md font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Home</span>
+                </a>
+              </li>
+              <li>
+                <a href="../destiny-techcraft-about/DestinyTechcraftAbout.html" class="block py-gutter-md font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">About</span>
+                </a>
+              </li>
+              <li>
+                <a href="../destiny-techcraft-services/DestinyTechcraftServices.html" class="block py-gutter-md font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Services</span>
+                </a>
+              </li>
+              <li>
+                <a href="../destiny-techcraft-process/DestinyTechcraftProcess.html" class="block py-gutter-md font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Process</span>
+                </a>
+              </li>
+              <li>
+                <a href="#contact-split" class="block py-gutter-md font-label text-label-lg text-on-surface">
+                  <span data-design-text-token="label-lg">Contact</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="flex items-center justify-between gap-gutter-md pt-gutter-xs">
+            <div class="flex items-center gap-gutter-xs font-mono text-mono-sm" aria-label="Mobile region switcher">
+              <span class="text-on-surface underline underline-offset-4" data-design-text-token="mono-sm">India</span>
+              <span class="text-on-surface-muted" data-design-text-token="mono-sm">/</span>
+              <a href="https://destinytechcraft.tech" target="_blank" rel="noopener noreferrer" class="text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="mono-sm">Global ↗</span>
+              </a>
+            </div>
+
+            <a href="#project-brief" class="inline-flex items-center gap-gutter-xs text-on-surface border-b border-on-surface pb-gutter-xs rounded-none">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Start Your Project →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. CONTACT SPLIT SECTION (LIGHT — 12-COLUMN EDITORIAL SPLIT) -->
+      <section id="contact-split" class="w-full bg-surface pt-section-lg pb-section-xl">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-section-md items-start">
+
+          <!-- Left Column (5 cols — Direct Lines & Studio Info) -->
+          <div class="lg:col-span-5 flex flex-col gap-section-md">
+            <div class="flex flex-col gap-gutter-lg">
+              <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-on-surface-muted">START A CONVERSATION</span>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">Let’s build something together.</h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted text-pretty max-w-md">Tell us what you’re building or looking to grow. You’ll speak directly with our core team — no sales scripts, just a clear conversation.</p>
+            </div>
+
+            <!-- Clean 1px #DCDCD6 Divided Contact Rows -->
+            <ul class="border-t border-b border-outline divide-y divide-outline">
+              <li class="py-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">EMAIL</span>
+                <a href="mailto:destinytechcraft@gmail.com" class="font-headline text-title-lg text-on-surface hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="title-lg">
+                  destinytechcraft@gmail.com
+                </a>
+              </li>
+
+              <li class="py-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">PHONE / WHATSAPP</span>
+                <div class="flex flex-wrap items-center gap-gutter-sm font-mono text-mono-md text-on-surface tabular-nums">
+                  <a href="tel:+918237879978" class="hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="mono-md">+91 82378 79978</a>
+                  <span class="text-on-surface-muted" data-design-text-token="mono-md">·</span>
+                  <a href="tel:+917666076922" class="hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="mono-md">+91 76660 76922</a>
+                </div>
+              </li>
+
+              <li class="py-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">STUDIO</span>
+                <div class="flex flex-wrap items-center gap-gutter-xs font-body text-body-md text-on-surface">
+                  <span data-design-text-token="body-md">India (destinytechcraft.in)</span>
+                  <span class="text-on-surface-muted" data-design-text-token="body-md">·</span>
+                  <a href="https://destinytechcraft.tech" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="body-md">
+                    International Clients → destinytechcraft.tech
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right Column (7 cols — Minimalist Project Brief Form) -->
+          <div id="project-brief" class="lg:col-span-7 lg:pl-gutter-xl">
+            <form action="#" method="post" class="flex flex-col gap-section-md">
+
+              <!-- Step 01: Service Selector -->
+              <div class="flex flex-col gap-gutter-lg">
+                <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">
+                  01 / WHAT DO YOU NEED HELP WITH?
+                </span>
+
+                <div class="flex flex-wrap gap-gutter-md" role="group" aria-label="Service selection">
+                  <button type="button" data-service-option aria-pressed="true" class="inline-flex items-center gap-gutter-sm bg-primary text-on-primary border border-primary px-gutter-lg py-gutter-md rounded-none transition-colors duration-state-change ease-state-change">
+                    <span class="inline-block w-2 h-2 bg-accent rounded-none shrink-0" aria-hidden="true"></span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Branding &amp; Identity</span>
+                  </button>
+
+                  <button type="button" data-service-option aria-pressed="true" class="inline-flex items-center gap-gutter-sm bg-primary text-on-primary border border-primary px-gutter-lg py-gutter-md rounded-none transition-colors duration-state-change ease-state-change">
+                    <span class="inline-block w-2 h-2 bg-accent rounded-none shrink-0" aria-hidden="true"></span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Website &amp; Technology</span>
+                  </button>
+
+                  <button type="button" data-service-option aria-pressed="false" class="inline-flex items-center gap-gutter-sm bg-surface text-on-surface border border-outline px-gutter-lg py-gutter-md rounded-none hover:border-primary transition-colors duration-state-change ease-state-change">
+                    <span class="hidden w-2 h-2 bg-accent rounded-none shrink-0" aria-hidden="true"></span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Marketing &amp; Growth</span>
+                  </button>
+
+                  <button type="button" data-service-option aria-pressed="false" class="inline-flex items-center gap-gutter-sm bg-surface text-on-surface border border-outline px-gutter-lg py-gutter-md rounded-none hover:border-primary transition-colors duration-state-change ease-state-change">
+                    <span class="hidden w-2 h-2 bg-accent rounded-none shrink-0" aria-hidden="true"></span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Media &amp; Production</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 02: Your Details -->
+              <div class="flex flex-col gap-gutter-xl">
+                <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">
+                  02 / YOUR DETAILS
+                </span>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-gutter-xl gap-y-gutter-xl">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="full-name" class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">Full Name</label>
+                    <input id="full-name" name="full-name" type="text" placeholder="Aarav Deshmukh" class="w-full bg-transparent border-0 border-b border-outline px-0 py-gutter-md font-body text-body-md text-on-surface placeholder:text-on-surface-muted rounded-none focus:ring-0 focus:border-primary transition-colors duration-state-change">
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="email-address" class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">Email Address</label>
+                    <input id="email-address" name="email-address" type="email" placeholder="aarav@company.in" class="w-full bg-transparent border-0 border-b border-outline px-0 py-gutter-md font-body text-body-md text-on-surface placeholder:text-on-surface-muted rounded-none focus:ring-0 focus:border-primary transition-colors duration-state-change">
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="phone-number" class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">Phone / WhatsApp Number</label>
+                    <input id="phone-number" name="phone-number" type="tel" placeholder="+91 98200 12345" class="w-full bg-transparent border-0 border-b border-outline px-0 py-gutter-md font-body text-body-md text-on-surface placeholder:text-on-surface-muted rounded-none focus:ring-0 focus:border-primary transition-colors duration-state-change">
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="company-name" class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">Company / Brand Name</label>
+                    <input id="company-name" name="company-name" type="text" placeholder="NexGen Retail" class="w-full bg-transparent border-0 border-b border-outline px-0 py-gutter-md font-body text-body-md text-on-surface placeholder:text-on-surface-muted rounded-none focus:ring-0 focus:border-primary transition-colors duration-state-change">
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="project-brief-notes" class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">Project Brief</label>
+                  <textarea id="project-brief-notes" name="project-brief-notes" rows="3" placeholder="Tell us about your project, goals, and timeline" class="w-full bg-transparent border-0 border-b border-outline px-0 py-gutter-md font-body text-body-md text-on-surface placeholder:text-on-surface-muted rounded-none focus:ring-0 focus:border-primary transition-colors duration-state-change resize-none"></textarea>
+                </div>
+              </div>
+
+              <!-- Action Row -->
+              <div class="flex flex-wrap items-center gap-gutter-xl pt-gutter-sm">
+                <!-- COMPONENT: button-primary -->
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-primary text-on-primary px-gutter-xl py-gutter-md border border-primary rounded-none transition-colors duration-state-change ease-state-change hover:bg-on-surface-muted hover:border-on-surface-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Start Your Project →</span>
+                </button>
+
+                <a href="https://wa.me/918237879978" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="group inline-flex items-center gap-gutter-xs text-on-surface border-b border-on-surface pb-gutter-xs rounded-none transition-colors duration-state-change ease-state-change hover:text-on-surface-muted hover:border-on-surface-muted">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Or message us directly on WhatsApp →</span>
+                </a>
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 3. FOOTER (MATTE BLACK #111111) -->
+    <footer id="contact" class="w-full bg-surface-dark text-on-surface-dark pt-section-lg pb-gutter-xl border-t border-outline-dark">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-section-md">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="inline-flex items-baseline">
+              <span class="font-display text-display-lg-mobile md:text-display-lg uppercase tracking-tighter text-on-surface-dark" data-design-text-token="display-lg">DESTINY TECHCRAFT</span>
+              <span class="inline-block w-3 h-3 bg-accent ml-gutter-xs rounded-none" aria-hidden="true"></span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-dark-muted max-w-md text-pretty" data-design-text-token="body-md">
+              destinytechcraft.in — Multi-disciplinary creative &amp; technology studio in India.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md lg:items-end">
+            <span class="font-mono text-mono-sm uppercase text-on-surface-dark-muted" data-design-text-token="mono-sm">START A CONVERSATION</span>
+            <a href="mailto:destinytechcraft@gmail.com" class="font-headline text-title-lg text-on-surface-dark hover:text-on-surface-dark-muted transition-colors duration-state-change" data-design-text-token="title-lg">
+              destinytechcraft@gmail.com
+            </a>
+            <div class="flex flex-wrap items-center gap-gutter-lg font-mono text-mono-md text-on-surface-dark-muted tabular-nums">
+              <a href="tel:+918237879978" class="hover:text-on-surface-dark transition-colors duration-state-change" data-design-text-token="mono-md">+91 82378 79978</a>
+              <a href="tel:+917666076922" class="hover:text-on-surface-dark transition-colors duration-state-change" data-design-text-token="mono-md">+91 76660 76922</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-outline-dark flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+          <p class="font-body text-body-sm text-on-surface-dark-muted" data-design-text-token="body-sm">
+            © 2026 Destiny TechCraft. All rights reserved.
+          </p>
+          <span class="font-mono text-mono-sm text-on-surface-dark-muted" data-design-text-token="mono-sm">INDIA / GLOBAL</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (menuToggle && mobileMenu) {
+        var label = menuToggle.querySelector('span');
+        menuToggle.addEventListener('click', function () {
+          var isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+          menuToggle.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+          if (isOpen) {
+            mobileMenu.classList.add('hidden');
+            if (label) label.textContent = 'MENU';
+          } else {
+            mobileMenu.classList.remove('hidden');
+            if (label) label.textContent = 'CLOSE';
+          }
+        });
+      }
+
+      var serviceButtons = document.querySelectorAll('[data-service-option]');
+      serviceButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var selected = btn.getAttribute('aria-pressed') === 'true';
+          var dot = btn.querySelector('span[aria-hidden="true"]');
+          if (selected) {
+            btn.setAttribute('aria-pressed', 'false');
+            btn.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
+            btn.classList.add('bg-surface', 'text-on-surface', 'border-outline', 'hover:border-primary');
+            if (dot) {
+              dot.classList.add('hidden');
+              dot.classList.remove('inline-block');
+            }
+          } else {
+            btn.setAttribute('aria-pressed', 'true');
+            btn.classList.remove('bg-surface', 'text-on-surface', 'border-outline', 'hover:border-primary');
+            btn.classList.add('bg-primary', 'text-on-primary', 'border-primary');
+            if (dot) {
+              dot.classList.remove('hidden');
+              dot.classList.add('inline-block');
+            }
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,420 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Destiny Techcraft</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="47f3089984e3f5d0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#111111',
+        'on-primary': '#FFFFFF',
+        'accent': '#D9531E',
+        'surface': '#F6F5F1',
+        'on-surface': '#111111',
+        'on-surface-muted': '#5E5F5C',
+        'outline': '#DCDCD6',
+        'surface-dark': '#111111',
+        'on-surface-dark': '#FFFFFF',
+        'on-surface-dark-muted': '#ADABAA',
+        'outline-dark': '#2A2A28',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-2.2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.4px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.9px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'link-nudge': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'link-nudge': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'link-nudge': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. TOP NAVIGATION (LIGHT) -->
+    <header class="w-full bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <!-- Left: Wordmark -->
+        <a href="../destiny-techcraft-homepage/DestinyTechcraftHomepage.html" class="inline-flex items-baseline shrink-0 group">
+          <span class="font-headline text-title-lg uppercase tracking-tighter font-bold text-on-surface" data-design-text-token="title-lg">DESTINY TECHCRAFT</span>
+          <span class="inline-block w-2 h-2 bg-accent ml-gutter-xs rounded-none" aria-hidden="true"></span>
+        </a>
+
+        <!-- Center: 5 Clean Text Links -->
+        <nav aria-label="Primary navigation" class="hidden md:block">
+          <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex items-center gap-gutter-xl">
+            <li>
+              <a href="../destiny-techcraft-homepage/DestinyTechcraftHomepage.html" class="font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Home</span>
+              </a>
+            </li>
+            <li>
+              <a href="#philosophy" aria-current="page" class="font-label text-label-lg text-on-surface border-b border-on-surface pb-gutter-xs">
+                <span data-design-text-token="label-lg">About</span>
+              </a>
+            </li>
+            <li>
+              <a href="../destiny-techcraft-services/DestinyTechcraftServices.html" class="font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Services</span>
+              </a>
+            </li>
+            <li>
+              <a href="#principles" class="font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Process</span>
+              </a>
+            </li>
+            <li>
+              <a href="#contact" class="font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Right: Region Switcher + Underlined CTA + Mobile MENU -->
+        <div class="flex items-center gap-gutter-xl shrink-0">
+          <div class="hidden md:flex items-center gap-gutter-xs font-mono text-mono-sm" aria-label="Region switcher">
+            <span class="text-on-surface underline underline-offset-4" data-design-text-token="mono-sm">India</span>
+            <span class="text-on-surface-muted" data-design-text-token="mono-sm">/</span>
+            <a href="https://destinytechcraft.tech" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="mono-sm">Global ↗</span>
+            </a>
+          </div>
+
+          <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex group items-center gap-gutter-xs text-on-surface border-b border-on-surface pb-gutter-xs rounded-none transition-colors duration-state-change ease-state-change hover:text-on-surface-muted hover:border-on-surface-muted">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Start Your Project</span>
+            <span class="font-label text-label-lg transition-transform duration-link-nudge ease-link-nudge group-hover:translate-x-1" aria-hidden="true" data-design-text-token="label-lg">→</span>
+          </a>
+
+          <button type="button" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden font-mono text-mono-sm uppercase text-on-surface border border-outline px-gutter-md py-gutter-sm rounded-none hover:border-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="mono-sm">MENU</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Slide-Down Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-surface border-t border-outline">
+        <div class="px-gutter-lg py-gutter-xl flex flex-col gap-gutter-lg">
+          <nav aria-label="Mobile navigation">
+            <ul class="flex flex-col border-t border-b border-outline divide-y divide-outline">
+              <li>
+                <a href="../destiny-techcraft-homepage/DestinyTechcraftHomepage.html" class="block py-gutter-md font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Home</span>
+                </a>
+              </li>
+              <li>
+                <a href="#philosophy" class="block py-gutter-md font-label text-label-lg text-on-surface">
+                  <span data-design-text-token="label-lg">About</span>
+                </a>
+              </li>
+              <li>
+                <a href="../destiny-techcraft-services/DestinyTechcraftServices.html" class="block py-gutter-md font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Services</span>
+                </a>
+              </li>
+              <li>
+                <a href="#principles" class="block py-gutter-md font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Process</span>
+                </a>
+              </li>
+              <li>
+                <a href="#contact" class="block py-gutter-md font-label text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Contact</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="flex items-center justify-between gap-gutter-md pt-gutter-xs">
+            <div class="flex items-center gap-gutter-xs font-mono text-mono-sm" aria-label="Mobile region switcher">
+              <span class="text-on-surface underline underline-offset-4" data-design-text-token="mono-sm">India</span>
+              <span class="text-on-surface-muted" data-design-text-token="mono-sm">/</span>
+              <a href="https://destinytechcraft.tech" target="_blank" rel="noopener noreferrer" class="text-on-surface-muted hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="mono-sm">Global ↗</span>
+              </a>
+            </div>
+
+            <a href="#contact" class="inline-flex items-center gap-gutter-xs text-on-surface border-b border-on-surface pb-gutter-xs rounded-none">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Start Your Project →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. PAGE HERO (LIGHT, 1PX BOTTOM BORDER) -->
+      <section class="w-full bg-surface pt-section-lg pb-section-xl border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-section-md">
+          <div class="flex flex-col gap-gutter-lg">
+            <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-on-surface-muted">ABOUT THE STUDIO</span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-on-surface text-balance max-w-5xl">Design, technology, marketing, and intelligence under one roof.</h1>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-end pt-gutter-md">
+            <div class="md:col-span-6"></div>
+            <div class="md:col-span-6 md:text-right flex md:justify-end">
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted max-w-lg text-pretty">Destiny TechCraft is a multi-disciplinary creative and tech studio partnering with startups, enterprises, and institutions across India and worldwide.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. STUDIO PHILOSOPHY (LIGHT — 12-COLUMN EDITORIAL SPLIT) -->
+      <section id="philosophy" class="w-full bg-surface py-section-xl">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-section-md items-start">
+          <!-- Left Column (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">WHO WE ARE</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              We don’t just build — we strategize, design, develop, and grow.
+            </h2>
+          </div>
+
+          <!-- Right Column (7 cols) -->
+          <div class="lg:col-span-7 flex flex-col gap-section-md">
+            <div class="flex flex-col gap-gutter-lg max-w-prose">
+              <p class="font-body text-body-lg text-on-surface-muted text-pretty" data-design-text-token="body-lg">
+                Most growing organizations get slowed down by fragmented handoffs between separate branding studios, software vendors, and marketing agencies. When strategy, design, and engineering live in different silos, momentum is lost in translation.
+              </p>
+              <p class="font-body text-body-lg text-on-surface-muted text-pretty" data-design-text-token="body-lg">
+                Destiny TechCraft operates as a single, goal-oriented partner from zero to one and beyond. We align brand positioning, digital infrastructure, and growth execution into one cohesive system built to perform.
+              </p>
+            </div>
+
+            <!-- 3-Column Horizontal Stat/Fact Row -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 border-t border-b border-outline divide-y sm:divide-y-0 sm:divide-x divide-outline">
+              <div class="py-gutter-lg sm:pr-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">2023</span>
+                <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">Founded</span>
+              </div>
+              <div class="py-gutter-lg sm:px-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">01–04</span>
+                <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">Core Disciplines</span>
+              </div>
+              <div class="py-gutter-lg sm:pl-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">India &amp; Global</span>
+                <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">Dual Studio Presence</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CORE PRINCIPLES (HIGH-CONTRAST MATTE BLACK #111111 BAND) -->
+      <section id="principles" class="w-full bg-surface-dark text-on-surface-dark py-section-xl">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-section-md items-start">
+          <!-- Left Side -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span class="inline-block w-2 h-2 bg-accent rounded-none" aria-hidden="true"></span>
+              <span class="font-mono text-mono-sm uppercase text-on-surface-dark-muted" data-design-text-token="mono-sm">CORE PRINCIPLES</span>
+            </div>
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface-dark text-balance" data-design-text-token="display-lg">
+              How we think and work.
+            </h2>
+          </div>
+
+          <!-- Right Side: 1px #2A2A28 Divided Vertical List of 5 Principles -->
+          <div class="lg:col-span-7">
+            <ul class="border-t border-b border-outline-dark divide-y divide-outline-dark">
+              <li class="py-gutter-xl grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-baseline">
+                <span class="sm:col-span-2 font-mono text-mono-md text-on-surface-dark-muted tabular-nums" data-design-text-token="mono-md">01 /</span>
+                <div class="sm:col-span-10 flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-on-surface-dark" data-design-text-token="title-lg">End-to-End Ownership</h3>
+                  <p class="font-body text-body-md text-on-surface-dark-muted text-pretty" data-design-text-token="body-md">
+                    One unified team from initial strategy to live launch and ongoing growth.
+                  </p>
+                </div>
+              </li>
+
+              <li class="py-gutter-xl grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-baseline">
+                <span class="sm:col-span-2 font-mono text-mono-md text-on-surface-dark-muted tabular-nums" data-design-text-token="mono-md">02 /</span>
+                <div class="sm:col-span-10 flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-on-surface-dark" data-design-text-token="title-lg">Business-First Strategy</h3>
+                  <p class="font-body text-body-md text-on-surface-dark-muted text-pretty" data-design-text-token="body-md">
+                    Every design and engineering decision is tied to real business outcomes.
+                  </p>
+                </div>
+              </li>
+
+              <li class="py-gutter-xl grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-baseline">
+                <span class="sm:col-span-2 font-mono text-mono-md text-on-surface-dark-muted tabular-nums" data-design-text-token="mono-md">03 /</span>
+                <div class="sm:col-span-10 flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-on-surface-dark" data-design-text-token="title-lg">Design + Technology Integration</h3>
+                  <p class="font-body text-body-md text-on-surface-dark-muted text-pretty" data-design-text-token="body-md">
+                    Brand identity and software architecture built together, never in silos.
+                  </p>
+                </div>
+              </li>
+
+              <li class="py-gutter-xl grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-baseline">
+                <span class="sm:col-span-2 font-mono text-mono-md text-on-surface-dark-muted tabular-nums" data-design-text-token="mono-md">04 /</span>
+                <div class="sm:col-span-10 flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-on-surface-dark" data-design-text-token="title-lg">Growth-Driven Execution</h3>
+                  <p class="font-body text-body-md text-on-surface-dark-muted text-pretty" data-design-text-token="body-md">
+                    Launch is just the starting line; we build systems designed to convert and scale.
+                  </p>
+                </div>
+              </li>
+
+              <li class="py-gutter-xl grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-baseline">
+                <span class="sm:col-span-2 font-mono text-mono-md text-on-surface-dark-muted tabular-nums" data-design-text-token="mono-md">05 /</span>
+                <div class="sm:col-span-10 flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-on-surface-dark" data-design-text-token="title-lg">Scalable Digital Infrastructure</h3>
+                  <p class="font-body text-body-md text-on-surface-dark-muted text-pretty" data-design-text-token="body-md">
+                    Clean, dependable foundations that grow with your organization.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. SECTORS & REACH (LIGHT) -->
+      <section class="w-full bg-surface py-section-xl">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+            <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">SECTORS &amp; REACH</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Built for ambitious teams.
+            </h2>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-xl">
+            <p class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+              From film festivals and founder communities to security firms, retail brands, and institutions — we craft growth for teams ready to level up.
+            </p>
+
+            <a href="../destiny-techcraft-services/DestinyTechcraftServices.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="group inline-flex items-center gap-gutter-xs text-on-surface border-b border-on-surface pb-gutter-xs rounded-none transition-colors duration-state-change ease-state-change hover:text-on-surface-muted hover:border-on-surface-muted">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Explore Our Process</span>
+              <span class="font-label text-label-lg transition-transform duration-link-nudge ease-link-nudge group-hover:translate-x-1" aria-hidden="true" data-design-text-token="label-lg">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 6. FOOTER (MATTE BLACK #111111) -->
+    <footer id="contact" class="w-full bg-surface-dark text-on-surface-dark pt-section-lg pb-gutter-xl border-t border-outline-dark">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-section-md">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="inline-flex items-baseline">
+              <span class="font-display text-display-lg-mobile md:text-display-lg uppercase tracking-tighter text-on-surface-dark" data-design-text-token="display-lg">DESTINY TECHCRAFT</span>
+              <span class="inline-block w-3 h-3 bg-accent ml-gutter-xs rounded-none" aria-hidden="true"></span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-dark-muted max-w-md text-pretty" data-design-text-token="body-md">
+              destinytechcraft.in — Multi-disciplinary creative &amp; technology studio in India.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md lg:items-end">
+            <span class="font-mono text-mono-sm uppercase text-on-surface-dark-muted" data-design-text-token="mono-sm">START A CONVERSATION</span>
+            <a href="mailto:destinytechcraft@gmail.com" class="font-headline text-title-lg text-on-surface-dark hover:text-on-surface-dark-muted transition-colors duration-state-change" data-design-text-token="title-lg">
+              destinytechcraft@gmail.com
+            </a>
+            <div class="flex flex-wrap items-center gap-gutter-lg font-mono text-mono-md text-on-surface-dark-muted tabular-nums">
+              <a href="tel:+918237879978" class="hover:text-on-surface-dark transition-colors duration-state-change" data-design-text-token="mono-md">+91 82378 79978</a>
+              <a href="tel:+917666076922" class="hover:text-on-surface-dark transition-colors duration-state-change" data-design-text-token="mono-md">+91 76660 76922</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-outline-dark flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+          <p class="font-body text-body-sm text-on-surface-dark-muted" data-design-text-token="body-sm">
+            © 2026 Destiny TechCraft. All rights reserved.
+          </p>
+          <span class="font-mono text-mono-sm text-on-surface-dark-muted" data-design-text-token="mono-sm">INDIA / GLOBAL</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (!menuToggle || !mobileMenu) return;
+
+      var label = menuToggle.querySelector('span');
+      menuToggle.addEventListener('click', function () {
+        var isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+        if (isOpen) {
+          mobileMenu.classList.add('hidden');
+          if (label) label.textContent = 'MENU';
+        } else {
+          mobileMenu.classList.remove('hidden');
+          if (label) label.textContent = 'CLOSE';
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
